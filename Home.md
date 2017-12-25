@@ -1,4 +1,4 @@
-# 欢迎来到物业管理系统！
+# Welcome to Science Park Property Management System!
 
-## Abort：
-    小组开发，思考逻辑，实现功能。
+## Abort:
+     Group development, thinking logic, to achieve functionality.
